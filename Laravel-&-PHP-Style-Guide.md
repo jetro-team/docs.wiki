@@ -1,5 +1,3 @@
-# Laravel & PHP Style Guide
-
 - [About Laravel](#about-laravel)
 - [General PHP Rules](#general-php-rules)
 - [Class defaults](#class-defaults)
